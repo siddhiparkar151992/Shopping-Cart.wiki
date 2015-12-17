@@ -1,1 +1,1 @@
-![Home Page](C:\Users\parkar_s\Desktop\Angular Shopping cart\Untitled.png)
+![Home Page](C:\Users\parkar_s\Desktop\Angular Shopping cart\Untitled.jpg)
